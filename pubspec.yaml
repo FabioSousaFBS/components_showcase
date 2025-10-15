@@ -1,0 +1,32 @@
+name: components_showcase
+description: "Aplicação Flutter Web interativa para visualizar e testar todos os componentes da biblioteca components_lib em tempo real."
+
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Local components library
+  components_lib:
+    path: ../components_lib
+  widgetbook: ^3.7.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  widgetbook_generator: ^3.7.1
+  build_runner: ^2.4.13
+
+# The following section is specific to Flutter packages.
+flutter:
+  uses-material-design: true
